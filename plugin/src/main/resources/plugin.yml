@@ -1,4 +1,4 @@
-main: com.artformgames.core.Main
+main: com.eashweaver.core.Main
 name: ArtCore
 
 version: ${project.version}
@@ -6,7 +6,7 @@ description: ${project.description}
 website: ${project.url}
 
 authors:
-  - ArtformGames
+  - EashweaverGames
   - CarmJos
 
 api-version: 1.16
